@@ -11,4 +11,8 @@ The app i’ll be making will be the sequal to Flappy Bird. Flappy has spent cou
 * Leaderbords (?)
 
 ## Sketches
+This will be the gameplay scene. ![Gameplay](https://github.com/jeroen365/Flappy-Revenge/blob/master/gameplay.PNG)
 
+This will be the look of the start and retry menu. ![Menu] (https://github.com/jeroen365/Flappy-Revenge/blob/master/menu.jpg)
+
+This excludes the shop for it has not been specifically designed.
