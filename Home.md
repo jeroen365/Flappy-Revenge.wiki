@@ -1,6 +1,6 @@
 Welcome to the Flappy-Revenge wiki!
 # Proposal
-## Flappy Bird Revenge
+## Flappy Revenge
 The app i’ll be making will be the sequal to Flappy Bird. Flappy has spent countless hours pointlessly flying past, and dying to, tubes and has frustrated thousands of people around the world. And he’s back, for revenge. In FB Revenge Flappy will have the opportunity to upgrade himself to get rid of those pesky tubes and release the frustration players have build up over the past  year. Upgrades include but not limit to : Extra lives, wall hacks and nuclear weapons.
 
 
@@ -11,8 +11,29 @@ The app i’ll be making will be the sequal to Flappy Bird. Flappy has spent cou
 * Leaderbords (?)
 
 ## Sketches
-This will be the gameplay scene. ![Gameplay](https://github.com/jeroen365/Flappy-Revenge/blob/master/gameplay.PNG)
 
 This will be the look of the start and retry menu. ![Menu] (https://github.com/jeroen365/Flappy-Revenge/blob/master/menu.jpg)
 
+This will be the gameplay scene. ![Gameplay](https://github.com/jeroen365/Flappy-Revenge/blob/master/gameplay.PNG)
+
 This excludes the shop for it has not been specifically designed.
+
+## Parts of the game
+
+As can be seen in the sketches the game will have 3 possible screens but only 2 views. First the player will be presented with the menu stating 'start' or 'menu'. Next the gameplay scene will be presented in which the player can tap to control the bird and dodge the pipes. Every time the bird traverses a pipe gap he will be rewarded with a point.
+
+When the player clicks 'Shop' he will be presented with the second view in which he can chose to buy upgrades with the points he collected.
+
+## API's
+
+Flappy Revenge will be build using SpriteKit and standard Xcode API's. Points and potential upgrades will be saved in NSUserdefaults.
+
+## Potential struggles
+
+A potential problem would be to switch from a SpriteKit gamescene to a new view. This could be overcome by just presenting a label in which the store will be shown instead of a new view. 
+
+Other struggles might be to implement increasing difficulty to prevent Flappy from cruising through the level when he has a particular upgrade. In other words to prevent Flappy from becoming OP.
+
+## Similar Applications
+
+Of course the main application this will resemble will be Flappy Bird. The visual style will be very similar but the gameplay will differ after the first few runs ( when the player will be able to upgrade Flappy).  The upgrade system will work similar to many other games, for instance Paper Flight where the user can buy upgrades to his paper plane to fly even further.
