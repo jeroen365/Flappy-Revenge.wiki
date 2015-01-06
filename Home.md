@@ -1,12 +1,14 @@
 Welcome to the Flappy-Revenge wiki!
 # Proposal
 ## Flappy Revenge
-The app i’ll be making will be the sequal to Flappy Bird. Flappy has spent countless hours pointlessly flying past, and dying to, tubes and has frustrated thousands of people around the world. And he’s back, for revenge. In FB Revenge Flappy will have the opportunity to upgrade himself to get rid of those pesky tubes and release the frustration players have build up over the past  year. Upgrades include but not limit to : Extra lives, wall hacks and nuclear weapons.
+The app I’ll be making will be the sequal to Flappy Bird. Flappy has spent countless hours pointlessly flying past, and dying to, tubes and has frustrated thousands of people around the world. And he’s back, for revenge. In FB Revenge Flappy will have the opportunity to upgrade himself to get rid of those pesky tubes and release the frustration players have build up over the past  year. Upgrades include but not limit to : Extra lives, wall hacks and nuclear weapons.
 
 
 ## Features
 * A fully functional Flappy Bird game.
-* Collectable points for upgrades.
+* Collectable points per gameplay.
+* Collectable points overal used for upgrades.
+* A list of various upgrades you can purchase
 * An upgrade store. 
 * Leaderbords (?)
 
@@ -20,9 +22,9 @@ This excludes the shop for it has not been specifically designed.
 
 ## Parts of the game
 
-As can be seen in the sketches the game will have 3 possible screens but only 2 views. First the player will be presented with the menu stating 'start' or 'menu'. Next the gameplay scene will be presented in which the player can tap to control the bird and dodge the pipes. Every time the bird traverses a pipe gap he will be rewarded with a point.
+As can be seen in the sketches the game will have 3 possible screens but only 2 views. First the player will be presented with the menu stating 'start' or 'menu'. Next the gameplay scene will be presented in which the player can tap to control the bird and dodge the pipes. Every time the bird traverses a pipe gap he will be rewarded with a point, accompanied by a 'pling'  sound so the player knows he got a point. As the player gets more points per gameplay the game will get harder by producing more pipes. Every run the amount of points the player gets will be added to the total amount of points the player has over each of its games. These global points will be used in the upgrade store.
 
-When the player clicks 'Shop' he will be presented with the second view in which he can chose to buy upgrades with the points he collected.
+When the player clicks 'Shop' he will be presented with the second view in which he can chose to buy upgrades with the points he collected. These upgrades will initially be to make the bird survive longer, such as an extra life, might include some aesthetics such as the christmas hat shown on the screenshot and later will be to make the bird feel powerful such as lasers, which will be fire-able by pressing a fire button somewhere on the screen.
 
 ## API's
 
