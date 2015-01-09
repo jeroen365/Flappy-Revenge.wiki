@@ -14,11 +14,9 @@ The app I’ll be making will be the sequal to Flappy Bird. Flappy has spent cou
 
 ## Sketches
 
-This will be the look of the start and retry menu. ![Menu] (https://github.com/jeroen365/Flappy-Revenge/blob/master/menu.jpg)
+The main routine of the game will look like this ![views](https://github.com/jeroen365/Flappy-Revenge/blob/master/Views.jpg)
 
-This will be the gameplay scene. ![Gameplay](https://github.com/jeroen365/Flappy-Revenge/blob/master/gameplay.PNG)
-
-This excludes the shop for it has not been specifically designed.
+This means the players has two options to chose from when he starts/dies. He either continues playing or he presses shop and buys items with his new earned coins.
 
 ## Parts of the game
 
