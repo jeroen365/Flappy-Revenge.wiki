@@ -18,6 +18,10 @@ The main routine of the game will look like this ![views](https://github.com/jer
 
 This means the players has two options to chose from when he starts/dies. He either continues playing or he presses shop and buys items with his new earned coins.
 
+## MVP
+
+The minimal viable product will be a fully functional flappy bird game. Fully functioning includes a point system, a restart menu and at least one upgrade buyable in the game's shop.
+
 ## Parts of the game
 
 As can be seen in the sketches the game will have 3 possible screens but only 2 views. First the player will be presented with the menu stating 'start' or 'menu'. Next the gameplay scene will be presented in which the player can tap to control the bird and dodge the pipes. Every time the bird traverses a pipe gap he will be rewarded with a point, accompanied by a 'pling'  sound so the player knows he got a point. As the player gets more points per gameplay the game will get harder by producing more pipes. Every run the amount of points the player gets will be added to the total amount of points the player has over each of its games. These global points will be used in the upgrade store.
