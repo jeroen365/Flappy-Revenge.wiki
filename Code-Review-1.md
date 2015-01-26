@@ -1,4 +1,6 @@
-## FlappyRevenge
+## FlappyRevenge, (door Emile)
+
+
 
 ####Names 
 Names are consistent, except for a few cases (pipe1, pipe2)
