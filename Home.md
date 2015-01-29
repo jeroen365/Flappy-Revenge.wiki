@@ -14,7 +14,7 @@ The app I’ll be making will be the sequal to Flappy Bird. Flappy has spent cou
 
 ## Sketches
 
-The main routine of the game will look like this ![views](https://github.com/jeroen365/Flappy-Revenge/blob/master/Resources/Views.jpg)
+The main routine of the game will look like this ![views](https://github.com/jeroen365/Flappy-Revenge/blob/master/Doc/Views.jpg)
 
 This means the players has two options to chose from when he starts/dies. He either continues playing or he presses shop and buys items with his new earned coins.
 
