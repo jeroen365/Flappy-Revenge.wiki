@@ -1,16 +1,16 @@
 Welcome to the Flappy-Revenge wiki!
 # Proposal
 ## Flappy Revenge
-The app I’ll be making will be the sequal to Flappy Bird. Flappy has spent countless hours pointlessly flying past, and dying to, tubes and has frustrated thousands of people around the world. And he’s back for revenge. In Flappy Revenge Flappy will have the opportunity to upgrade himself to get rid of those pesky tubes and release the frustration players have build up over the past  year. Upgrades include but not limit to : Extra lives, wall hacks and (nuclear) weapons.
+The app I’ll be making will be the sequal to Flappy Bird. Flappy has spent countless hours pointlessly flying past, and dying to, tubes and has frustrated thousands of people around the world. And he’s back for revenge. In Flappy Revenge Flappy will have the opportunity to upgrade himself to get rid of those pesky tubes and release the frustration players have build up over the past  year. Upgrades include but not limit to : Lasers, easy game mode and skins.
 
 
-## Features of MVP
-* A fully functional Flappy Bird game.
-* Collectable points per gameplay.
+## Features of the game
+* A fully functional arcade game.
+* Highscores.
 * Collectable points overal used for upgrades.
 * A list of various upgrades you can purchase
 * An upgrade store. 
-* Leaderbords (?)
+
 
 ## Sketches
 
@@ -24,19 +24,21 @@ The minimal viable product will be a fully functional flappy bird game. Fully fu
 
 ## Parts of the game
 
-As can be seen in the sketches the game will have 3 possible screens but only 2 views. First the player will be presented with the menu stating 'start' or 'menu'. Next the gameplay scene will be presented in which the player can tap to control the bird and dodge the pipes. Every time the bird traverses a pipe gap he will be rewarded with a point, accompanied by a 'pling'  sound so the player knows he got a point. As the player gets more points per gameplay the game will get harder by producing more pipes. Every run the amount of points the player gets will be added to the total amount of points the player has over each of its games. These global points will be used in the upgrade store.
+As can be seen in the sketches the game will have 3 possible screens but only 2 SKScenes. First the player will be presented with the GameScene. As soon as the player touches the screen the game starts. In The gameplay scene will  the player can tap to control the bird and dodge the pipes. Every time the bird traverses a pipe gap he will be rewarded with a point, accompanied by a 'pling'  sound so the player knows he got a point. Every run the amount of points the player gets will be added to the total amount of points the player has over each of its games. These global points will be used in the upgrade store.
 
-When the player clicks 'Shop' he will be presented with the second view in which he can chose to buy upgrades with the points he collected. These upgrades will initially be to make the bird survive longer, such as an extra life, might include some aesthetics such as the christmas hat shown on the screenshot and later will be to make the bird feel powerful such as lasers, which will be fire-able by pressing a fire button somewhere on the screen.
+When the player clicks 'Shop' he will be presented with the second SKScene in which he can chose to buy upgrades with the points he collected. These upgrades will initially be to make the bird survive longer, such as an easy game mode, might include some aesthetics such as the christmas hat shown on the screenshot and later will be to make the bird feel powerful such as lasers, which will be fire-able by pressing a fire button somewhere on the screen. Items bought will be added to the NSUserdefault Inventory. 
+
+When the ShopScene reveals the GameScene, NSUserdefaults will be loaded to check for bought upgrades. GameScene will adept according to these upgrades, for instance by adding a fire button or widening the pipe gaps when easy mode is bought.
+
+## Classes
+
+Different classes will load the textures and attributes for SKSpriteNodes used in the game. All nodes will be positioned in the GameScene, because they need the frame of GameScene to position them self in proportion to each other. Due to the programmatically positioning of the Nodes nearly every Node needs the position of the frame of GameScene or the position of another Node, hence GameScene is a pretty long class. When the bird hits a pipe, the ground of the frame borders, the gameOverMenu will be presented. This is a node containing various labels, initialized in gameOverMenuItems. GameScene will recognize touches according to the label their names, and act accordingly. 
+
+ShopScene presents the game shop and handles user interaction. It saves all bought items in the Inventory NSUserdefault. SchopScene loads a background and a node named ShopItems, containing all items. ShopItems is a node with a fixed sized which initializes every shop item with the class ShopItem. 
 
 ## API's
 
-Flappy Revenge will be build using SpriteKit and standard Xcode API's. Points and potential upgrades will be saved in NSUserdefaults.
-
-## Potential struggles
-
-A potential problem would be to switch from a SpriteKit gamescene to a new view. This could be overcome by just presenting a label in which the store will be shown instead of a new view. 
-
-Other struggles might be to implement increasing difficulty to prevent Flappy from cruising through the level when he has a particular upgrade. In other words to prevent Flappy from becoming OP.
+Flappy Revenge will be build using SpriteKit and standard Xcode API's. Points and upgrades will be saved in NSUserdefaults.
 
 ## Similar Applications
 
